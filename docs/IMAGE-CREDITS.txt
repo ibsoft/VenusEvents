@@ -1,0 +1,46 @@
+VenusEvents image credits and scientific sources
+
+venus.jpg: PIA23791 Figure 2, NASA/JPL-Caltech; image processing Kevin M. Gill.
+Mariner 10 orange/ultraviolet false-colour composite, acquired 7–8 February 1974.
+https://science.nasa.gov/photojournal/venus-from-mariner-10/
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23791/figures/PIA23791_fig2.jpg
+Original image retained. Native display scaling/animation only; not a current cloud map.
+
+hubble.jpg: NASA / L. Esposito (University of Colorado), HST WFPC2.
+Ultraviolet observation acquired 24 January 1995. Original published labels retained.
+https://science.nasa.gov/asset/hubble/venus-cloud-tops/
+
+cd1.jpg and cd2.jpg: unaltered embedded Figures 1 and 2, extracted from:
+Kardasis et al. (2022), Amateur Observers Witness the Return of Venus' Cloud Discontinuity.
+Atmosphere 13(2), 348. https://doi.org/10.3390/atmos13020348
+https://mdpi-res.com/d_attachment/atmosphere/atmosphere-13-00348/article_deploy/atmosphere-13-00348.pdf
+Copyright the authors, distributed under Creative Commons Attribution 4.0:
+https://creativecommons.org/licenses/by/4.0/
+Figure 1: observations during the 2019/2020 eastern elongation, showing different morphologies.
+Observer names and UTC timestamps remain embedded in the figure; detailed observation metadata in Table 1 of the paper.
+Figure 2: time composites of middle clouds (NIR ~900–1000 nm); red ovals mark large atmospheric features.
+Equirectangular projections 60 N to 60 S: A 14–18 Nov 2019; B 19–23 Nov; C 24–28 Nov;
+D 29 Nov–3 Dec; E 4–8 Dec. A. Wesley, E. Kardasis; N. MacNeill also contributes to D.
+
+Additional science:
+Peralta et al. (2023), Venus cloud discontinuity in 2022: The first long-term study with uninterrupted observations.
+Astronomy & Astrophysics 672, L2. https://doi.org/10.1051/0004-6361/202244822
+NASA Venus Facts: https://science.nasa.gov/venus/venus-facts/
+NASA atmospheric structure reference: https://ntrs.nasa.gov/citations/20240000076
+ESA New details on venusian clouds revealed:
+https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/New_details_on_venusian_clouds_revealed
+
+All scientific image text remains in its original published language. No endorsement by NASA, ESA or the authors is implied.
+
+nir-patterns.jpg: NASA/JPL, Galileo NIMS, 10 February 1990, 2.3 micrometres nightside.
+PIA00124. https://science.nasa.gov/photojournal/infrared-image-of-low-clouds-on-venus/
+Original false-colour image retained. Equatorial blocky clouds and elongated filaments.
+
+galileo-patterns.jpg: NASA/JPL, Galileo SSI, 1990 Venus flyby, enhanced/high-pass-filtered views.
+PIA00110. https://science.nasa.gov/photojournal/four-views-of-venus-high-pass-filter/
+Original image retained. Bright polar hoods and complex equatorial patterns.
+Exact filter passband is not specified on the cited image page and is not inferred by the app.
+
+atmosphere-en.png / atmosphere-el.png: Original VenusEvents scientific diagrams, 2026.
+Representative altitude ranges and thermodynamic landmarks based on NASA Venus Facts,
+NASA/CR-20240000076 and ESA Venus Express descriptions. Not a photograph or live profile.

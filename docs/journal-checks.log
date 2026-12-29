@@ -1,0 +1,3 @@
+PASS observation saved
+PASS observation persists after restart
+PASS test observation deleted
